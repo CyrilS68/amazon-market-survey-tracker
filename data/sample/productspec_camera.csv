@@ -1,0 +1,7 @@
+idProduct,resolutionMP,hResolution,vResolution,sensorSize,aperture,hFov,vFov,PTRange,IR850nm,whiteLight,lightRangeM,privacyMode,H264,H265,ONVIF,RTSP,WDR,builtinMic,builtinSpeaker,wifi24GHz,wifi5GHz,lan,microSDmaxGB,cloudStorage,motionDetection,peopleDetection,vehicleDetection,petDetection,powerSupply,poeSupport,poeClass,solar,battery,batteryCapacityMAh,indoorMount,outdoorMount,minTempC,maxTempC,googleAssistant,alexa,appleHomeKit,notes
+1,8,3840,2160,1/1.8,2.0,105,55,,1,1,30,0,1,1,1,1,1,1,0,0,0,1,256,0,1,1,1,0,PoE/DC12V,1,Class 3,0,0,,0,1,-10,60,0,0,0,
+2,5,2560,1920,1/2.7,2.0,80,44,,1,0,30,0,1,1,1,1,0,1,0,0,0,1,256,0,1,1,1,0,PoE/DC12V,1,Class 3,0,0,,0,1,-10,60,0,0,0,
+3,2,1920,1080,1/2.8,2.0,360,360,360/105,1,1,15,0,1,1,1,1,0,1,1,1,0,0,256,1,1,1,0,0,DC5V,0,,0,0,,1,1,-10,45,1,1,0,
+4,4,2560,1440,1/2.8,2.0,360,360,360/,1,1,30,0,1,1,1,1,0,1,1,1,0,0,512,1,1,1,0,0,DC5V,0,,0,0,,1,1,-20,50,1,0,0,
+5,5,2560,1920,1/2.7,2.0,90,51,,1,1,40,0,1,1,1,1,1,1,1,1,1,0,256,0,1,1,0,0,DC12V,0,,0,0,,0,1,-10,50,0,1,0,
+6,2,1920,1080,1/2.8,2.0,135,62,,1,0,10,0,1,1,0,0,0,0,0,1,0,0,0,1,1,0,0,0,Solar,0,,1,1,13400,0,1,-20,45,0,1,0,

@@ -1,0 +1,3 @@
+idProduct,videoChannels,playbackChannels,lanType,poePortCount,poeSupport,poeStandard,poeBudgetW,sataCount,hddMaxSizeTB,externalSata,hddIncluded,notes
+7,8,4,Gigabit,0,0,,0,1,10,0,0,Standalone NVR - no PoE ports
+8,16,8,Gigabit,0,0,,0,2,8,0,0,Standalone NVR - 16 channels

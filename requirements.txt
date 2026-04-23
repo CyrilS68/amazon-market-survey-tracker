@@ -1,0 +1,9 @@
+# Amazon Market Survey Tracker — Python dependencies
+#
+# All scripts use only the Python standard library.
+# No third-party packages are required.
+#
+# Required: Python 3.9+
+#
+# Standard library modules used:
+#   csv, sqlite3, pathlib, argparse, re, sys, datetime

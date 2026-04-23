@@ -1,0 +1,11 @@
+idProduct,idBrand,idCategory,name,name2,imageURL,isActive
+1,1,1,RLC-810A,Reolink 4K PoE Smart Detection Camera,,1
+2,1,1,RLC-510A,Reolink 5MP PoE Smart Detection Camera,,1
+3,2,1,EZVIZ C8c,EZVIZ 2MP WiFi 360 Pan/Tilt Camera,,1
+4,3,1,Tapo C510W,Tapo 2K Outdoor WiFi 360 Camera,,1
+5,4,1,ANNKE C500,ANNKE 5MP Dual-Band WiFi Camera,,1
+6,5,1,SoloCam S220,eufy Security Solar WiFi Camera,,1
+7,1,2,RLK8-800D4 NVR,Reolink 8-Channel 4K NVR,,1
+8,4,2,N48PAW NVR,ANNKE 16-Channel 4K NVR,,1
+9,2,3,EZVIZ CP4,EZVIZ Digital Doorbell 4600mAh,,1
+10,3,3,Tapo D235,Tapo 2K+ Wireless Video Doorbell,,1
